@@ -34,7 +34,7 @@ Resume - https://drive.google.com/file/d/1IoYa-vSF_C9Jm1q3hLH1J3OIWnY3z8HY/view?
 
 ---
 
-### 💬 Social :3
+### 💬 Social 
 
 *   **📫 How to reach me:** mattholguin@proton.me
 *   **💬 Ask me about:** My Projects, collaborations, or building something cool for you (its hard to think of personal proj ideas).
