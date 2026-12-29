@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am currently a student at CSUF who enjoys the process of creating software and this is my github to showcase a bit of it. Whether it be creating fun video games for my baby cousin or working on an ai engine to help people make better decisions, I can find fun in it all.
+I recently graduated from CSUF with my B.S in C.S! I enjoy the process of creating software and this is my github to showcase a bit of it. Whether it be creating fun video games for my baby cousin or working on an ai engine to help people make better decisions, I can find fun in it all.
 
 Resume - https://drive.google.com/file/d/1cpMCDB7VRS9YSMEwZ4FJQkBTpVNzhN5m/view?usp=sharing
 
