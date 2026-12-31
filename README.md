@@ -10,7 +10,7 @@ Resume - https://drive.google.com/file/d/1cpMCDB7VRS9YSMEwZ4FJQkBTpVNzhN5m/view?
 *   **Frameworks & Libraries I've used:** Qt Framework, React, Vite, OpenSSL, Unity, Flask/Flask-SocketIO, FastAPI, Numpy, Pandas, Matplotlib, scikit-learn
 *   **Tools & Platforms:** Git, GitHub, Render, AWS, VS Code(fav IDE)
 *   OS most familiar with: MacOS, Linux, Windows
-### Current Endeavors
+### Experience
 
 * Job: AI Youth Workforce development Intern -> Skillset Group
   - Mainly use AI tooling to automate administrative processes for city of La Puente.
